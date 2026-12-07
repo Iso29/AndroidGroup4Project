@@ -5,14 +5,30 @@
     android:layout_height="match_parent"
     android:background="#478766">
 
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/headerGuidLine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.1"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/footerGuidLine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.90"/>
+
     <ImageView
         android:id="@+id/loginIV"
         android:layout_width="200dp"
         android:layout_height="184dp"
         android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintBottom_toTopOf="@id/emailET"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/headerGuidLine" />
 
     <androidx.appcompat.widget.AppCompatEditText
         android:id="@+id/emailET"
@@ -25,9 +41,10 @@
         android:inputType="textEmailAddress"
         android:paddingHorizontal="24dp"
         android:paddingVertical="12dp"
-        android:textColor="@color/white"
+        android:textColor="#313131"
         android:textColorHint="#9B9B9B"
         android:textStyle="italic|bold"
+        app:layout_constraintBottom_toTopOf="@id/passwordET"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/loginIV" />
@@ -43,9 +60,10 @@
         android:inputType="textPassword"
         android:paddingHorizontal="24dp"
         android:paddingVertical="12dp"
-        android:textColor="@color/white"
+        android:textColor="#313131"
         android:textColorHint="#9B9B9B"
         android:textStyle="italic|bold"
+        app:layout_constraintBottom_toTopOf="@id/loginButton"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/emailET" />
@@ -61,63 +79,9 @@
         android:text="Login"
         android:textColor="@color/white"
         android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/footerGuidLine"
         app:layout_constraintEnd_toEndOf="@id/passwordET"
         app:layout_constraintStart_toStartOf="@id/passwordET"
         app:layout_constraintTop_toBottomOf="@id/passwordET" />
 
-    <GridLayout
-        android:id="@+id/tictactoeGV"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginHorizontal="24dp"
-        android:layout_marginVertical="36dp"
-        android:orientation="horizontal"
-        android:columnCount="4"
-        app:layout_constraintTop_toBottomOf="@id/loginButton">
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-
-        <ImageView
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:src="@drawable/search_ic" />
-    </GridLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
