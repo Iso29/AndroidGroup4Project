@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_color">#FFFFFF</color>
+    <color name="secondary_color">#42130F</color>
+    <color name="brand_color">#F44336</color>
+    <color name="primary_text_color">#000000</color>
+    <color name="secondary_text_color">#626262</color>
 </resources>

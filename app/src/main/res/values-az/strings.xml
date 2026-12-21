@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyFirstAndroidProject</string>
+    <string name="login">Giris et</string>
+</resources>
